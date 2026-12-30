@@ -2,11 +2,9 @@
 
 [Open BriefReady](https://briefready-pink-tau.vercel.app) 
 
-**No Quote, No Confirmation.** NextUs · Nandana Krishnan and Ahlam Mohammed · Code of Duty Round 2
+**No Quote, No Confirmation.** NextUs ·  Ahlam Mohammed and Nandana Krishnan  · Code of Duty 
 
 <img width="1907" height="1196" alt="Screenshot 2026-12-30 121711" src="https://github.com/user-attachments/assets/be612dbb-545c-4c1e-8e40-e148f0aea2ef" />
-
-
 
 BriefReady turns client requests into editable briefs with source quotations, deliverables and prioritised questions. The UI runs without a login. The operator supplies credentials once on the server.
 
@@ -26,7 +24,7 @@ A client asks for a “modern website, quickly”. A developer needs to know whi
 - Developed the Language & Clarity Inspector.
 - Managed the GitHub repository and deployed BriefReady to Vercel.
 - Delivered the technical presentation and demonstrated the product.
-
+  
 ### Nandana Krishnan — AI & Software Engineering Lead
 
 - Designed the requirements intelligence and AI workflows.
@@ -39,7 +37,7 @@ A client asks for a “modern website, quickly”. A developer needs to know whi
 - Evaluated AI outputs and handled security and quality assurance.
 - Wrote the technical documentation and demonstrated the product.
 
-## Round 2 features
+## Phase 2 features
 
 - **Proof Mode** highlights the original passage in a request, document or reply.
 - **Assumption Firewall** checks each quotation in its stated source and keeps unsupported claims out of confirmed scope. Review the interpretation before sharing.
